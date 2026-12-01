@@ -1,0 +1,73 @@
+http://localhost:3600/isr/p/lampa-led
+ #  status  x-nextjs-cache  TTFB      API  widzi    HTML z   cache-control
+ 1  200     MISS            1575 ms     2  -        10:33:21 s-maxage=60, stale-while-revalidate=31535940
+ 2  200     HIT                1 ms     0  -        10:33:21 s-maxage=60, stale-while-revalidate=31535940
+ 3  200     HIT                1 ms     0  -        10:33:21 s-maxage=60, stale-while-revalidate=31535940
+ 4  200     HIT                1 ms     0  -        10:33:21 s-maxage=60, stale-while-revalidate=31535940
+ 5  200     HIT                1 ms     0  -        10:33:21 s-maxage=60, stale-while-revalidate=31535940
+mediana TTFB 1 ms · zapytań do API: 2 na 5 wejść
+http://localhost:3600/ssr/p/lampa-led
+ #  status  x-nextjs-cache  TTFB      API  widzi    HTML z   cache-control
+ 1  200     -               1514 ms     2  gość     10:33:23 private, no-cache, no-store, max-age=0, must-revalidate
+ 2  200     -               1514 ms     2  gość     10:33:25 private, no-cache, no-store, max-age=0, must-revalidate
+ 3  200     -               1513 ms     2  gość     10:33:26 private, no-cache, no-store, max-age=0, must-revalidate
+ 4  200     -               1513 ms     2  gość     10:33:28 private, no-cache, no-store, max-age=0, must-revalidate
+ 5  200     -               1513 ms     2  gość     10:33:29 private, no-cache, no-store, max-age=0, must-revalidate
+mediana TTFB 1513 ms · zapytań do API: 10 na 5 wejść
+http://localhost:3600/ssr/p/lampa-led  (cookie session=firma-a)
+ #  status  x-nextjs-cache  TTFB      API  widzi    HTML z   cache-control
+ 1  200     -               1508 ms     2  firma-a  10:33:31 private, no-cache, no-store, max-age=0, must-revalidate
+ 2  200     -               1513 ms     2  firma-a  10:33:32 private, no-cache, no-store, max-age=0, must-revalidate
+ 3  200     -               1512 ms     2  firma-a  10:33:34 private, no-cache, no-store, max-age=0, must-revalidate
+mediana TTFB 1512 ms · zapytań do API: 6 na 3 wejść
+http://localhost:3600/naive/p/lampa-led
+ #  status  x-nextjs-cache  TTFB      API  widzi    HTML z   cache-control
+ 1  200     -               1509 ms     2  gość     10:33:36 private, no-cache, no-store, max-age=0, must-revalidate
+ 2  200     -               1510 ms     2  gość     10:33:37 private, no-cache, no-store, max-age=0, must-revalidate
+ 3  200     -               1510 ms     2  gość     10:33:39 private, no-cache, no-store, max-age=0, must-revalidate
+ 4  200     -               1511 ms     2  gość     10:33:40 private, no-cache, no-store, max-age=0, must-revalidate
+ 5  200     -               1511 ms     2  gość     10:33:42 private, no-cache, no-store, max-age=0, must-revalidate
+mediana TTFB 1510 ms · zapytań do API: 10 na 5 wejść
+http://localhost:3600/gsp-default/p/lampa-led
+ #  status  x-nextjs-cache  TTFB      API  widzi    HTML z   cache-control
+ 1  200     -               1508 ms     2  -        10:33:43 private, no-cache, no-store, max-age=0, must-revalidate
+ 2  200     -               1512 ms     2  -        10:33:46 private, no-cache, no-store, max-age=0, must-revalidate
+ 3  200     -               1512 ms     2  -        10:33:48 private, no-cache, no-store, max-age=0, must-revalidate
+ 4  200     -               1512 ms     2  -        10:33:51 private, no-cache, no-store, max-age=0, must-revalidate
+ 5  200     -               1512 ms     2  -        10:33:53 private, no-cache, no-store, max-age=0, must-revalidate
+mediana TTFB 1512 ms · zapytań do API: 10 na 5 wejść
+http://localhost:3600/gsp/p/panel-led
+ #  status  x-nextjs-cache  TTFB      API  widzi    HTML z   cache-control
+ 1  200     -               1509 ms     1  -        10:33:55 private, no-cache, no-store, max-age=0, must-revalidate
+ 2  200     -                  7 ms     0  -        10:33:56 private, no-cache, no-store, max-age=0, must-revalidate
+ 3  200     -                  8 ms     0  -        10:33:57 private, no-cache, no-store, max-age=0, must-revalidate
+ 4  200     -                  7 ms     0  -        10:33:58 private, no-cache, no-store, max-age=0, must-revalidate
+ 5  200     -                  7 ms     0  -        10:33:59 private, no-cache, no-store, max-age=0, must-revalidate
+mediana TTFB 7 ms · zapytań do API: 1 na 5 wejść
+http://localhost:3600/broken/p/panel-led
+ #  status  x-nextjs-cache  TTFB      API  widzi    HTML z   cache-control
+ 1  500     -                  6 ms     0  -        -        private, no-cache, no-store, max-age=0, must-revalidate
+ 2  500     -                  4 ms     0  -        -        private, no-cache, no-store, max-age=0, must-revalidate
+ 3  500     -                  3 ms     0  -        -        private, no-cache, no-store, max-age=0, must-revalidate
+mediana TTFB 4 ms · zapytań do API: 0 na 3 wejść
+http://localhost:3600/nostore/p/lampa-led
+ #  status  x-nextjs-cache  TTFB      API  widzi    HTML z   cache-control
+ 1  500     -                  4 ms     0  -        -        private, no-cache, no-store, max-age=0, must-revalidate
+ 2  500     -                  3 ms     0  -        -        private, no-cache, no-store, max-age=0, must-revalidate
+ 3  500     -                  3 ms     0  -        -        private, no-cache, no-store, max-age=0, must-revalidate
+mediana TTFB 3 ms · zapytań do API: 0 na 3 wejść
+http://localhost:3600/force/p/panel-led  (cookie session=firma-a)
+ #  status  x-nextjs-cache  TTFB      API  widzi    HTML z   cache-control
+ 1  200     MISS               5 ms     0  gość     10:33:59 s-maxage=60, stale-while-revalidate=31535940
+ 2  200     HIT                1 ms     0  gość     10:33:59 s-maxage=60, stale-while-revalidate=31535940
+ 3  200     HIT                1 ms     0  gość     10:33:59 s-maxage=60, stale-while-revalidate=31535940
+mediana TTFB 1 ms · zapytań do API: 0 na 3 wejść
+mediana TTFB 1510 ms · zapytań do API: 200 na 100 wejść
+mediana TTFB 0 ms · zapytań do API: 2 na 100 wejść
+http://localhost:3600/isr/p/lampa-led
+ #  status  x-nextjs-cache  TTFB      API  widzi    HTML z   cache-control
+ 1  200     STALE              1 ms     0  -        10:33:21 s-maxage=60, stale-while-revalidate=31535940
+ 2  200     HIT                3 ms     0  -        10:36:34 s-maxage=60, stale-while-revalidate=31535940
+ 3  200     STALE              3 ms     0  -        10:36:34 s-maxage=60, stale-while-revalidate=31535940
+ 4  200     HIT                3 ms     0  -        10:37:37 s-maxage=60, stale-while-revalidate=31535940
+mediana TTFB 3 ms · zapytań do API: 0 na 4 wejść

@@ -1,0 +1,9 @@
+wariant       next dev              next start
+ssr           200 -     firma-a     200 -     firma-a
+naive         200 -     firma-a     200 -     firma-a
+gsp-default   200 -     -           200 -     -
+gsp           200 -     -           200 -     -
+broken        200 -     firma-a     500 -     -
+nostore       200 -     -           500 -     -
+force         200 -     gość        200 MISS  gość
+isr           200 -     -           200 MISS  -

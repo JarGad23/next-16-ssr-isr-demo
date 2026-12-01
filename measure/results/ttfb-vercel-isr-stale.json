@@ -1,0 +1,46 @@
+{
+  "url": "https://next-16-ssr-isr-demo.vercel.app/isr/p/tasma-led",
+  "user": null,
+  "n": 4,
+  "date": "2026-11-29T11:01:10.639Z",
+  "medianTtfbMs": 119,
+  "apiCalls": null,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 119,
+      "cache": "vercel HIT",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:59:28",
+      "apiCalls": "-"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 113,
+      "cache": "vercel STALE",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:59:28",
+      "apiCalls": "-"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 257,
+      "cache": "vercel HIT",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "12:00:42",
+      "apiCalls": "-"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 119,
+      "cache": "vercel HIT",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "12:00:42",
+      "apiCalls": "-"
+    }
+  ]
+}

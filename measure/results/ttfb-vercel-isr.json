@@ -1,0 +1,64 @@
+{
+  "url": "https://next-16-ssr-isr-demo.vercel.app/isr/p/tasma-led",
+  "user": null,
+  "n": 6,
+  "date": "2026-11-29T10:59:29.692Z",
+  "medianTtfbMs": 124,
+  "apiCalls": null,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 1954,
+      "cache": "-",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:59:28",
+      "apiCalls": "-"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 391,
+      "cache": "-",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:59:28",
+      "apiCalls": "-"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 113,
+      "cache": "-",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:59:28",
+      "apiCalls": "-"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 124,
+      "cache": "-",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:59:28",
+      "apiCalls": "-"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 108,
+      "cache": "-",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:59:28",
+      "apiCalls": "-"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 107,
+      "cache": "-",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:59:28",
+      "apiCalls": "-"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "http://localhost:3600/force/p/panel-led",
+  "user": "firma-a",
+  "n": 3,
+  "date": "2026-11-29T09:33:59.952Z",
+  "medianTtfbMs": 1,
+  "apiCalls": 0,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 5,
+      "cache": "MISS",
+      "cacheControl": "s-maxage=60, stale-while-revalidate=31535940",
+      "shows": "gość",
+      "renderedAt": "10:33:59",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1,
+      "cache": "HIT",
+      "cacheControl": "s-maxage=60, stale-while-revalidate=31535940",
+      "shows": "gość",
+      "renderedAt": "10:33:59",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1,
+      "cache": "HIT",
+      "cacheControl": "s-maxage=60, stale-while-revalidate=31535940",
+      "shows": "gość",
+      "renderedAt": "10:33:59",
+      "apiCalls": 0
+    }
+  ]
+}

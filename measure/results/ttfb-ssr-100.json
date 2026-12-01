@@ -1,0 +1,910 @@
+{
+  "url": "http://localhost:3600/ssr/p/lampa-led",
+  "user": null,
+  "n": 100,
+  "date": "2026-11-29T09:36:33.017Z",
+  "medianTtfbMs": 1510,
+  "apiCalls": 200,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:01",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:03",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:04",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:06",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:07",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:09",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1513,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:10",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:12",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:13",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:15",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:16",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:18",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:19",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:21",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:22",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:24",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:26",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:27",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:29",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:30",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:32",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:33",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:35",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:36",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:38",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:39",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:41",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:42",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:44",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:45",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:47",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:49",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:50",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:52",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:53",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:55",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:56",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:58",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:34:59",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:01",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:02",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:04",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:05",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:07",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:08",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:10",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:11",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:13",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:15",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:16",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:18",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1513,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:19",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:21",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:22",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:24",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:25",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1507,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:27",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:28",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:30",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1508,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:31",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:33",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1508,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:34",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1508,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:36",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:37",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:39",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:40",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:42",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:44",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:45",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:47",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:48",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:50",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:51",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1508,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:53",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:54",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:56",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:57",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:35:59",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:00",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:02",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1508,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:03",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:05",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:07",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:08",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:10",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1508,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:11",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1508,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:13",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:14",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:16",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:17",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:19",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:20",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:22",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:23",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:25",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1508,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:26",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:28",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1511,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:29",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:31",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1510,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:36:33",
+      "apiCalls": 2
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3600/ssr/p/lampa-led",
+  "user": null,
+  "n": 5,
+  "date": "2026-11-29T09:33:29.740Z",
+  "medianTtfbMs": 1513,
+  "apiCalls": 10,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 1514,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:33:23",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1514,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:33:25",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1513,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:33:26",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1513,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:33:28",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1513,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "10:33:29",
+      "apiCalls": 2
+    }
+  ]
+}

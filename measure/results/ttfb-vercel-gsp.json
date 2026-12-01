@@ -1,0 +1,37 @@
+{
+  "url": "https://next-16-ssr-isr-demo.vercel.app/gsp/p/panel-led",
+  "user": null,
+  "n": 3,
+  "date": "2026-11-29T10:58:51.338Z",
+  "medianTtfbMs": 398,
+  "apiCalls": 0,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 1804,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:58:47",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 254,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:58:49",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 398,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "11:58:51",
+      "apiCalls": 0
+    }
+  ]
+}

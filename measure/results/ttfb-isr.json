@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3600/isr/p/lampa-led",
+  "user": null,
+  "n": 5,
+  "date": "2026-11-29T09:33:22.022Z",
+  "medianTtfbMs": 1,
+  "apiCalls": 2,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 1575,
+      "cache": "MISS",
+      "cacheControl": "s-maxage=60, stale-while-revalidate=31535940",
+      "shows": "-",
+      "renderedAt": "10:33:21",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1,
+      "cache": "HIT",
+      "cacheControl": "s-maxage=60, stale-while-revalidate=31535940",
+      "shows": "-",
+      "renderedAt": "10:33:21",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1,
+      "cache": "HIT",
+      "cacheControl": "s-maxage=60, stale-while-revalidate=31535940",
+      "shows": "-",
+      "renderedAt": "10:33:21",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1,
+      "cache": "HIT",
+      "cacheControl": "s-maxage=60, stale-while-revalidate=31535940",
+      "shows": "-",
+      "renderedAt": "10:33:21",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1,
+      "cache": "HIT",
+      "cacheControl": "s-maxage=60, stale-while-revalidate=31535940",
+      "shows": "-",
+      "renderedAt": "10:33:21",
+      "apiCalls": 0
+    }
+  ]
+}

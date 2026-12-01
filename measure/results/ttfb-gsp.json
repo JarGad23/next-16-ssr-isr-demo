@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3600/gsp/p/panel-led",
+  "user": null,
+  "n": 5,
+  "date": "2026-11-29T09:33:59.676Z",
+  "medianTtfbMs": 7,
+  "apiCalls": 1,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 1509,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "10:33:55",
+      "apiCalls": 1
+    },
+    {
+      "status": 200,
+      "ttfbMs": 7,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "10:33:56",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 8,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "10:33:57",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 7,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "10:33:58",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 7,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "10:33:59",
+      "apiCalls": 0
+    }
+  ]
+}

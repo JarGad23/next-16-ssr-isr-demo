@@ -1,0 +1,11 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.vercel
+.env*
+
+# copies of the build for measure/instances.sh
+.instances
+!.env.example

@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3600/gsp-default/p/lampa-led",
+  "user": null,
+  "n": 5,
+  "date": "2026-11-29T09:33:53.937Z",
+  "medianTtfbMs": 1512,
+  "apiCalls": 10,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 1508,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "10:33:43",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "10:33:46",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "10:33:48",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "10:33:51",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "-",
+      "renderedAt": "10:33:53",
+      "apiCalls": 2
+    }
+  ]
+}

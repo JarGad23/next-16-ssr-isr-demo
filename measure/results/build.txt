@@ -1,0 +1,20 @@
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/me
+├ ● /broken/p/[slug]
+├ ○ /force/p/[slug]
+├ ƒ /gsp-default/p/[slug]
+├ ƒ /gsp/p/[slug]
+├ ● /isr-shift/p/[slug]
+├ ● /isr/p/[slug]
+├ ƒ /naive/p/[slug]
+├ ● /nostore/p/[slug]
+├ ƒ /session
+└ ƒ /ssr/p/[slug]
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

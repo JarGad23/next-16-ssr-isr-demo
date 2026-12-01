@@ -1,0 +1,37 @@
+{
+  "url": "https://next-16-ssr-isr-demo.vercel.app/naive/p/lampa-led",
+  "user": null,
+  "n": 3,
+  "date": "2026-11-29T10:58:40.106Z",
+  "medianTtfbMs": 1818,
+  "apiCalls": 0,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 1814,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "11:58:35",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1818,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "11:58:37",
+      "apiCalls": 0
+    },
+    {
+      "status": 200,
+      "ttfbMs": 2579,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "gość",
+      "renderedAt": "11:58:39",
+      "apiCalls": 0
+    }
+  ]
+}

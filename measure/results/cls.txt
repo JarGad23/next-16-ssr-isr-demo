@@ -1,0 +1,9 @@
+http://localhost:3600/ssr/p/lampa-led
+  telefon 390 px   CLS 0.000  [0.000, 0.000, 0.000]  brak przesunięć
+  desktop 1366 px  CLS 0.000  [0.000, 0.000, 0.000]  brak przesunięć
+http://localhost:3600/isr/p/lampa-led
+  telefon 390 px   CLS 0.000  [0.000, 0.000, 0.000]  brak przesunięć
+  desktop 1366 px  CLS 0.000  [0.000, 0.000, 0.000]  brak przesunięć
+http://localhost:3600/isr-shift/p/lampa-led
+  telefon 390 px   CLS 0.046  [0.046, 0.046, 0.046]  0.046 @ 1306 ms MAIN.product
+  desktop 1366 px  CLS 0.013  [0.013, 0.013, 0.013]  0.013 @ 36 ms MAIN.product

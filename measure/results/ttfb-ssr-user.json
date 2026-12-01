@@ -1,0 +1,37 @@
+{
+  "url": "http://localhost:3600/ssr/p/lampa-led",
+  "user": "firma-a",
+  "n": 3,
+  "date": "2026-11-29T09:33:34.425Z",
+  "medianTtfbMs": 1512,
+  "apiCalls": 6,
+  "rows": [
+    {
+      "status": 200,
+      "ttfbMs": 1508,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "firma-a",
+      "renderedAt": "10:33:31",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1513,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "firma-a",
+      "renderedAt": "10:33:32",
+      "apiCalls": 2
+    },
+    {
+      "status": 200,
+      "ttfbMs": 1512,
+      "cache": "-",
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "shows": "firma-a",
+      "renderedAt": "10:33:34",
+      "apiCalls": 2
+    }
+  ]
+}
